@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+library.db
+library_v2.db
+.push-last-branch/
+.push-last-repo/
